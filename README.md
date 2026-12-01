@@ -81,3 +81,4 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 These schemas provide a standardized format for organizing and validating data related to protein variants, experimental data, and thermodynamic properties. Each schema is tailored to capture specific aspects of protein data analysis, ensuring consistency and compatibility across datasets.
 
+Last update: 2026-12-01
